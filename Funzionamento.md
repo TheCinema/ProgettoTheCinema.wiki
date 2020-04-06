@@ -1,0 +1,1 @@
+dentro htdocs,create una cartella di nome "esPHP" e mettete dentro la cartella di nom "theCinema".
