@@ -1,2 +1,2 @@
 Welcome to the ProgettoTheCinema wiki!
-Salve,questa è una prova. Se avete dubbi...Cazzi vostri
+Salve,se avete dubbi leggete le note che vi ho scritto sotto
